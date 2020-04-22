@@ -1,4 +1,7 @@
-Binary search on array
+"""Binary search on array
+https://www.hackerrank.com/contests/smart-interviews-basic/challenges/si-basic-binary-search-on-array
+"""
+
 
 n, k = list(map(int,input().split())) 
 a = list(map(int,input().split())) 
